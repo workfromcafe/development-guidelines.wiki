@@ -1,1 +1,2 @@
-# Before Doing Coding
+# Before Coding
+- fork repository
